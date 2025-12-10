@@ -1,0 +1,27 @@
+name: CommandManager
+version: '${version}'
+main: com.viking.commandmanager.CommandManager
+api-version: '1.21'
+author: viking
+description: 命令管理插件 - 通过游戏内指令禁用和重定向命令
+
+softdepend:
+  - Essentials
+  - EssentialsX
+
+commands:
+  cmdmgr:
+    description: CommandManager 管理命令
+    usage: /<command> <disable|redirect|remove|list|reload|help> [参数]
+    permission: commandmanager.admin
+    aliases:
+      - commandmanager
+      - cm
+
+permissions:
+  commandmanager.admin:
+    description: 允许使用 CommandManager 管理命令
+    default: op
+  commandmanager.bypass:
+    description: 绕过命令禁用限制
+    default: false
